@@ -5,24 +5,27 @@ Schema of the PostgreSQL database
 ``` diff
 
 + Users Table
-  - fill in
-  - fill in
+  - Many to Many: User belongsToMany Image
+  - One to Many: User hasMany Image
+  - One to Many: User hasMany Favorite
+  - One to Many: User hasMany Profile
+  - One to Many: User hasMany Comment
 
 + Images Table
-  - fill in
-  - fill in
+  - Many to Many: Image belongsToMany User
+  - Many to One: Image belongsTo User
+  - One to Many: Image hasMany Favorite
 
 + Comments Table
-  - fill in
-  - fill in
-
-+ Favorites Table
-  - fill in
-  - fill in
+  - Many to One: Review belongsTo User
 
 + Profile Table
-  - fill in
-  - fill in
+  - Many to One: Profile belongsTo User
+
+- Favorites Table
+  - Join Table for User/Images
+  - Many to Many: Favorite belongsTo User
+  - Many to Many: Favorite belongsTo Image
 
 ```
 
