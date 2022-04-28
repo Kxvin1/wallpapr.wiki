@@ -26,7 +26,7 @@ Schema of the PostgreSQL database
 
 ```
 
-## `users table`
+## `Users table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, not null |
@@ -36,7 +36,7 @@ Schema of the PostgreSQL database
 * username, `unique: true`
 * email, `unique: true`
 
-## `images table`
+## `Images table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
@@ -44,4 +44,33 @@ Schema of the PostgreSQL database
 | userId        | integer       | foreign key |
 | tags          | array          | not null, defaultValue = []    |
 | favoritedCount| integer     |  not null, defaultValue = 0  |
-* `userId` references `users` table
+* `userId` references `Users` table
+
+## `Favorites table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----:|
+| id            | integer       | PK, not null |
+| imageId       | integer       | foreign key  |
+| userId        | integer       | foreign key  |
+* `userId` references `Users` table
+* `imageId` references `Images` table
+
+## `Comments table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----:|
+| id            | integer       | PK, not null |
+| commentText   | string        | not null  |
+| userId        | integer       | foreign key  |
+| rating        | integer       | not null  |
+* `userId` references `Users` table
+
+## `Profiles table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----:|
+| id            | integer       | PK, not null |
+| userId        | integer       | foreign key |
+| fullName      | string        |   not null |
+| location      | string        |   not null |
+| avatar        | string        |   defaultValue = "default-avatar.jpg" |
+| biography     | text          |   not null |
+* `userId` references `Users` table
