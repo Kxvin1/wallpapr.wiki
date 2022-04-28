@@ -45,7 +45,7 @@ Schema of the PostgreSQL database
 | id            | integer       | PK, not null |
 | userId        | integer       | foreign key |
 | imageURL      | string        |   not null |
-| tags          | array          | not null, defaultValue = []    |
+| tags          | array          | defaultValue = []    |
 | favoritedCount| integer     |  not null, defaultValue = 0  |
 * `userId` references `Users` table
 
