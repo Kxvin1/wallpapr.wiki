@@ -18,9 +18,11 @@ Schema of the PostgreSQL database
 
 + Comments Table
   - Many to One: Comment belongsTo User
+  - Many to One: Comment belongsTo Profile
 
 + Profile Table
   - Many to One: Profile belongsTo User
+  - One to Many: Profile hasMany Comment
 
 - Favorites Table
   - Join Table for User/Images
