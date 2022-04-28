@@ -18,8 +18,31 @@
 - Images have a counter that keeps track of how many Users on the app have Favorited an image
 
 ## 3. Profile Page
-- User can:
+- Users can:
   - Update the information in their profile
-  - 
+
+## 4. Comments
+- Users can:
+  - Read (get/view) all comments on any user's profile page (including their own)
+  - Create (add) a comment on another user's profile
+  - Delete a comment they have made on another user's profile
+
+## 5. Search
+- Users can:
+  - Search for images by tags
+
+
+## Bonus
+### - Additions to Profile Page:
+  - User can:
+    - Add/Remove Posts (image uploads) they have added on their profile
+### - Additions to Comments:
+  - User can:
+    - Edit comments they have previously posted
+### - Additions to Search:
+  - User can filter their search further:
+    - By resolution
+    - By number of favorites 
+    - By newest
 
 
