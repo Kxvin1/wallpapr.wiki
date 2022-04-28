@@ -36,6 +36,7 @@ Schema of the PostgreSQL database
 | username      | string(3, 256)    | unique, not null |
 | email         | string(3, 30)    | unique, not null |
 | hashedPassword| string.binary | unique, not null |
+
 * username, `unique: true`
 * email, `unique: true`
 
