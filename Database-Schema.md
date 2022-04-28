@@ -35,3 +35,13 @@ Schema of the PostgreSQL database
 | hashedPassword| string.binary | unique, not null |
 * username, `unique: true`
 * email, `unique: true`
+
+## `images table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----:|
+| id            | integer       | PK, not null |
+| imageURL      | string        |   not null |
+| userId        | integer       | foreign key |
+| tags          | array          | not null, defaultValue = []    |
+| favoritedCount| integer     |  not null, defaultValue = 0  |
+* `userId` references `users` table
