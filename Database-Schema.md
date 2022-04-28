@@ -49,15 +49,6 @@ Schema of the PostgreSQL database
 | favoritedCount| integer     |  not null, defaultValue = 0  |
 * `userId` references `Users` table
 
-## `Favorites table`
-| column names  | data type     | details|
-| ------------- |:-------------:| -----:|
-| id            | integer       | PK, not null |
-| userId        | integer       | foreign key  |
-| imageId       | integer       | foreign key  |
-* `userId` references `Users` table
-* `imageId` references `Images` table
-
 ## `Comments table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
@@ -77,3 +68,12 @@ Schema of the PostgreSQL database
 | avatar        | string        |   defaultValue = "default-avatar.jpg" |
 | biography     | text          |   not null |
 * `userId` references `Users` table
+
+## `Favorites table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----:|
+| id            | integer       | PK, not null |
+| userId        | integer       | foreign key  |
+| imageId       | integer       | foreign key  |
+* `userId` references `Users` table
+* `imageId` references `Images` table
