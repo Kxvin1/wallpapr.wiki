@@ -40,8 +40,8 @@ Schema of the PostgreSQL database
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
-| imageURL      | string        |   not null |
 | userId        | integer       | foreign key |
+| imageURL      | string        |   not null |
 | tags          | array          | not null, defaultValue = []    |
 | favoritedCount| integer     |  not null, defaultValue = 0  |
 * `userId` references `Users` table
@@ -50,8 +50,8 @@ Schema of the PostgreSQL database
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
-| imageId       | integer       | foreign key  |
 | userId        | integer       | foreign key  |
+| imageId       | integer       | foreign key  |
 * `userId` references `Users` table
 * `imageId` references `Images` table
 
@@ -59,8 +59,8 @@ Schema of the PostgreSQL database
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
-| commentText   | string        | not null  |
 | userId        | integer       | foreign key  |
+| commentText   | string        | not null  |
 | rating        | integer       | not null  |
 * `userId` references `Users` table
 
