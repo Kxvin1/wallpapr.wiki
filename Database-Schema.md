@@ -55,9 +55,10 @@ Schema of the PostgreSQL database
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
 | userId        | integer       | foreign key  |
-| commentText   | text        | not null  |
-| rating        | integer       | not null  |
+| uploaderId    | integer       | foreign key  |
+| commentText   | text          | not null  |
 * `userId` references `Users` table
+* `uploaderId` references `Users` table
 
 ## `Profiles table`
 | column names  | data type     | details|
