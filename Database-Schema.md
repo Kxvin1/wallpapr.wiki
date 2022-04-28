@@ -54,7 +54,7 @@ Schema of the PostgreSQL database
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
 | userId        | integer       | foreign key  |
-| commentText   | string        | not null  |
+| commentText   | text        | not null  |
 | rating        | integer       | not null  |
 * `userId` references `Users` table
 
