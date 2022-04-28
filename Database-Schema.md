@@ -5,27 +5,29 @@ Schema of the PostgreSQL database
 ``` diff
 
 + Users Table
-  - Many to Many: User belongsToMany Image
-  - One to Many: User hasMany Image
-  - One to Many: User hasMany Favorite
-  - One to Many: User hasMany Profile
-  - One to Many: User hasMany Comment
+  - Many to Many: User belongsToMany Image (fk: userId // through: "Favorite" // otherKey: imageId)
+  - One to Many: User hasMany Image (fk: userId)
+  - One to Many: User hasMany Favorite (fk: userId)
+  - One to Many: User hasMany Profile (fk: userId)
+  - One to Many: User hasMany Comment (fk: userId)
+  - One to Many: User hasMany Comment (fk: uploaderId)
 
 + Images Table
-  - Many to Many: Image belongsToMany User
-  - Many to One: Image belongsTo User
-  - One to Many: Image hasMany Favorite
+  - Many to Many: Image belongsToMany User (fk: imageId // through: "Favorite" // otherKey: userId)
+  - Many to One: Image belongsTo User (fk: userId)
+  - One to Many: Image hasMany Favorite (fk: imageId)
 
 + Comments Table
-  - Many to One: Comment belongsTo User
+  - Many to One: Comment belongsTo User (fk: userId)
+  - Many to One: Comment belongsTo User (fk: uploaderId)
 
 + Profile Table
-  - Many to One: Profile belongsTo User
+  - Many to One: Profile belongsTo User (fk: userId)
 
 - Favorites Table
   - Join Table for User/Images
-  - Many to Many: Favorite belongsTo User
-  - Many to Many: Favorite belongsTo Image
+  - Many to Many: Favorite belongsTo User (fk: userId)
+  - Many to Many: Favorite belongsTo Image (fk: imageId)
 
 ```
 
