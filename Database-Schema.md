@@ -17,7 +17,7 @@ Schema of the PostgreSQL database
   - One to Many: Image hasMany Favorite
 
 + Comments Table
-  - Many to One: Review belongsTo User
+  - Many to One: Comment belongsTo User
 
 + Profile Table
   - Many to One: Profile belongsTo User
