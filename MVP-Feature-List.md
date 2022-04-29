@@ -27,10 +27,6 @@
   - Create (add) a comment on another user's profile
   - Delete a comment they have made on another user's profile
 
-## 5. Search
-- Users can:
-  - Search for images by tags
-
 
 ## Bonus
 ### - Additions to Profile Page:
@@ -39,7 +35,8 @@
 ### - Additions to Comments:
   - User can:
     - Edit comments they have previously posted
-### - Additions to Search:
+### - Search:
+  - Search for images by tags
   - User can filter their search further:
     - By resolution
     - By number of favorites 
