@@ -41,5 +41,7 @@
     - By resolution
     - By number of favorites 
     - By newest
+### - Follows:
+  - Users can follow other Users
 
 
