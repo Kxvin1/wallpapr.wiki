@@ -43,5 +43,8 @@
     - By newest
 ### - Follows:
   - Users can follow other Users
+### - Albums:
+  - Each user can Create/Read/Update/Delete an album
+  - Each user can either have 0, 1, or many albums on their profile page
 
 
