@@ -11,11 +11,10 @@
 - User can create and read all of the wallpaper images that have been posted on the app
   - Read (view) each image from the Discover page links to the corresponding user that uploaded them
 - User can also do all of the following:
-  - Create a "post" (upload an image) with tags
+  - Create: Upload an image (from anywhere on the site)
   - Update an image's tags from their Portfolio page
   - Delete an image from their Portfolio page
 - User can 'Favorite' an image which will add that favorited image to their Favorites page
-- Images have a counter that keeps track of how many Users on the app have Favorited an image
 
 ## 3. Profile Page (Update)
 - Users can:
