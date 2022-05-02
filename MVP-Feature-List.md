@@ -7,7 +7,7 @@
 - Logged out users are redirected to the Splash page
   - Users that aren't logged in can only access the Splash page that contains the Login/Sign up features
 
-## 2. Images (full CRUD)
+## 2. Images (full CRUD via Uploads or Discover Page)
 - User can create and read all of the wallpaper images that have been posted on the app
   - Read (view) each image from the Discover page links to the corresponding user that uploaded them
 - User can also do all of the following:
@@ -20,7 +20,7 @@
 - Users can:
   - Update the information in their profile
 
-## 4. Comments (CRD)
+## 4. Comments (CRD via Profile Page)
 - Users can:
   - Read (get/view) all comments on any user's profile page (including their own)
   - Create (add) a comment on another user's profile
@@ -28,6 +28,8 @@
 
 
 ## Bonus
+### - AWS Upload
+  - AWS Upload for Image Modal
 ### - Replace Alert and Error Messages with React Toastify (for errors and successful/failed actions)
   - https://npm.io/package/react-toastify
   - Sign Up Modal
@@ -37,6 +39,7 @@
   - Image Delete Modal
 ### - Additions to Profile Page:
   - User can:
+    - View Images they have uploaded on their profile page
     - Add/Remove Posts (image uploads) they have added on their profile
 ### - Additions to Comments:
   - User can:
@@ -46,7 +49,7 @@
   - User can filter their search further:
     - By resolution
     - By number of favorites 
-    - By newest
+    - By newest/oldest
 ### - Follows:
   - Users can follow other Users
 ### - Albums:
