@@ -16,11 +16,12 @@
   - Delete an image from their Portfolio page
 - User can 'Favorite' an image which will add that favorited image to their Favorites page
 
-## 3. Profile Page (Update)
+## 3. Profile Page (Read)
 - Users can:
-  - Update the information in their profile
+  - View their own profile
+  - View other users' profiles
 
-## 4. Comments (CRD via Profile Page)
+## 3. Comments (CRD via Profile Page)
 - Users can:
   - Read (get/view) all comments on any user's profile page (including their own)
   - Create (add) a comment on another user's profile
