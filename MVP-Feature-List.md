@@ -37,6 +37,8 @@
   - Image Upload Modal
   - Image Edit Modal
   - Image Delete Modal
+### - Favorites Page:
+  - Users can 'favorite' images and they will be able to view all their Favorites on a specific page
 ### - Additions to Profile Page:
   - User can:
     - View Images they have uploaded on their profile page
