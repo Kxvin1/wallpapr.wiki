@@ -46,7 +46,7 @@
 
 ***
 
-## NYI Bonuses:
+## Not Yet Implemented Bonuses:
 ### - Favorites Page:
   - Users can 'favorite' images and they will be able to view all their Favorites on a specific page
 ### - Additions to Profile Page:
