@@ -7,7 +7,7 @@
 - Logged out users are redirected to the Splash page
   - Users that aren't logged in can only access the Splash page that contains the Login/Sign up features
 
-## 2. Images (full CRUD via Uploads or Discover Page)
+## 2. Images (Full CRUD with sitewide upload functionality)
 - User can create and read all of the wallpaper images that have been posted on the app
   - Read (view) each image from the Discover page links to the corresponding user that uploaded them
 - User can also do all of the following:
