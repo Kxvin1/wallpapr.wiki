@@ -23,8 +23,8 @@
 ## 4. Comments (CRD via Profile Page)
 - Users can:
   - Read (get/view) all comments on any user's profile page (including their own)
-  - Create (add) a comment on another user's profile
-  - Delete a comment they have made on another user's profile (or their own profile if they wrote it)
+  - Create (add) a comment on another user's profile, or their own profile if they wrote it
+  - Delete a comment they have made on another user's profile, or their own profile if they wrote it
 
 ## 5. Uploads Page (Read)
 - Users can:
