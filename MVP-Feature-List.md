@@ -42,7 +42,7 @@
 
 ***
 
-
+## Incomplete Bonuses:
 ### - Replace Alert and Error Messages with React Toastify (for errors and successful/failed actions)
   - https://npm.io/package/react-toastify
   - Sign Up Modal
