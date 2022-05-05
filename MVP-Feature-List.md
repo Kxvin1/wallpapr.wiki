@@ -39,7 +39,7 @@
   - AWS Upload for Image Modal
 ### - Additions to Profile Page:
   - User can:
-    - View Images they have uploaded on their profile page 
+    - View Images they have uploaded on a user's profile page by clicking on the Collections link
 ### - Search:
   - Search for images by tags
 
