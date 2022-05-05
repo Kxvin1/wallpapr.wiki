@@ -28,9 +28,21 @@
   - Delete a comment they have made on another user's profile
 
 
-## Bonus
+# Bonus
+
+## Completed Bonuses:
 ### - AWS Upload
   - AWS Upload for Image Modal
+### - Additions to Profile Page:
+  - User can:
+    - View Images they have uploaded on their profile page 
+### - Search:
+  - Search for images by tags
+
+
+***
+
+
 ### - Replace Alert and Error Messages with React Toastify (for errors and successful/failed actions)
   - https://npm.io/package/react-toastify
   - Sign Up Modal
@@ -42,13 +54,11 @@
   - Users can 'favorite' images and they will be able to view all their Favorites on a specific page
 ### - Additions to Profile Page:
   - User can:
-    - View Images they have uploaded on their profile page
     - Add/Remove Posts (image uploads) they have added on their profile
 ### - Additions to Comments:
   - User can:
     - Edit comments they have previously posted
 ### - Search:
-  - Search for images by tags
   - User can filter their search further:
     - By resolution
     - By number of favorites 
