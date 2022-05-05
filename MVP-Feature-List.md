@@ -34,7 +34,7 @@
 
 # Bonus
 
-## Completed Bonuses:
+## Implemented Bonuses:
 ### - AWS Upload
   - AWS Upload for Image Modal
 ### - Additions to Profile Page:
@@ -46,14 +46,7 @@
 
 ***
 
-## Incomplete Bonuses:
-### - Replace Alert and Error Messages with React Toastify (for errors and successful/failed actions)
-  - https://npm.io/package/react-toastify
-  - Add Comment Modal
-  - Delete Comment Modal
-  - Image Upload Modal
-  - Image Edit Modal
-  - Image Delete Modal
+## NYI Bonuses:
 ### - Favorites Page:
   - Users can 'favorite' images and they will be able to view all their Favorites on a specific page
 ### - Additions to Profile Page:
