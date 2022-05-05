@@ -14,18 +14,22 @@
   - Create: Upload an image (from anywhere on the site)
   - Update an image's tags from their Portfolio page
   - Delete an image from their Portfolio page
-- User can 'Favorite' an image which will add that favorited image to their Favorites page
 
 ## 3. Profile Page (Read)
 - Users can:
   - View their own profile
   - View other users' profiles
 
-## 3. Comments (CRD via Profile Page)
+## 4. Comments (CRD via Profile Page)
 - Users can:
   - Read (get/view) all comments on any user's profile page (including their own)
   - Create (add) a comment on another user's profile
   - Delete a comment they have made on another user's profile
+
+## 5. Uploads Page (Read)
+- Users can:
+  - View their Uploads page containing everything they've uploaded on the site
+  - View other Users' Uploads page containing everything that User has uploaded on the site
 
 
 # Bonus
